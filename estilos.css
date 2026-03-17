@@ -1,0 +1,283 @@
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* ENCABEZADO */
+
+
+header{
+background:linear-gradient(90deg,#141e30,#243b55);
+padding:35px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,0.6);
+}
+
+/* MENU */
+
+nav{
+background:#0b0b0b;
+padding:10px 0;
+
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav ul{
+list-style:none;
+margin:0;
+padding:0;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:25px;
+}
+
+nav ul li{
+position:relative;
+}
+
+nav ul li a{
+display:block;
+padding:12px 20px;
+color:white;
+text-decoration:none;
+font-weight:500;
+cursor:pointer;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00e5ff;
+background:rgba(255,255,255,0.08);
+border-radius:6px;
+}
+
+/* SUBMENU */
+
+nav ul li ul{
+display:none;
+position:absolute;
+background:#111;
+top:50px;
+left:0;
+min-width:160px;
+flex-direction:column;
+border-radius:8px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+nav ul li:hover ul{
+display:block;
+}
+
+nav ul li ul li a{
+padding:12px;
+}
+
+/* CONTENIDO */
+
+main{
+padding:40px;
+}
+
+/* TARJETAS DE FRASES */
+
+.frases{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.frase-card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:15px;
+width:260px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+transition:0.3s;
+border-left:4px solid #00e5ff;
+}
+
+.frase-card:hover{
+transform:translateY(-8px) scale(1.03);
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+.frase-card p{
+font-style:italic;
+font-size:15px;
+}
+
+.frase-card h4{
+margin-top:15px;
+color:#00e5ff;
+}
+
+/* FOOTER */
+
+footer{
+background:#0a0a0a;
+padding:15px;
+text-align:center;
+margin-top:40px;
+font-size:14px;
+}
+
+
+/* CONTENEDOR DE CITAS */
+
+.citas-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:20px;
+}
+
+/* TARJETAS DE CITAS */
+
+.citas-container blockquote{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:15px;
+width:260px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+transition:0.3s;
+border-left:4px solid #00e5ff;
+font-style:italic;
+}
+
+.citas-container blockquote:hover{
+transform:translateY(-8px) scale(1.03);
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* AUTOR */
+
+.citas-container span{
+display:block;
+margin-top:15px;
+color:#00e5ff;
+font-weight:bold;
+}
+
+.intro{
+max-width:800px;
+margin:40px auto;
+text-align:center;
+font-size:18px;
+line-height:1.6;
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.intro h2{
+font-size:32px;
+margin-bottom:15px;
+}
+
+.intro p{
+margin-bottom:15px;
+}
+
+/* SECCION FILOSOFOS */
+
+.filosofos{
+padding:60px 20px;
+text-align:center;
+}
+
+.filosofos h2{
+font-size:36px;
+margin-bottom:40px;
+}
+
+.filosofos-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+}
+
+/* TARJETA */
+
+.filosofo{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+border-radius:15px;
+width:220px;
+padding:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+transition:0.3s;
+position:relative;
+overflow:hidden;
+text-align:center;
+}
+
+.filosofo:hover{
+transform:translateY(-8px) scale(1.05);
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* IMAGEN */
+
+.filosofo img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+display:block;
+margin-bottom:10px;
+}
+
+/* NOMBRE */
+
+.filosofo h3{
+margin:10px 0;
+color:#00e5ff;
+}
+
+/* RESEÑA OCULTA */
+
+.filosofo p{
+opacity:0;
+font-size:14px;
+transition:0.4s;
+}
+
+/* CUANDO PASAS EL MOUSE */
+
+.filosofo:hover p{
+opacity:1;
+}
+
+
+.frase-principal{
+text-align:center;
+font-size:22px;
+font-style:italic;
+margin-top:20px;
+color:#00e5ff;
+}
+
+
+
+.imagen-filosofo{
+display:block;
+margin:30px auto;
+width:220px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+
